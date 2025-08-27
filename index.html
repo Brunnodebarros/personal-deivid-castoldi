@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deivid Castoldi - Personal Trainer & Consultoria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Swiper.js Carrossel -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Teko:wght@500;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a;
+            background-image: url('https://www.transparenttextures.com/patterns/dark-matter.png');
+            color: #e5e7eb;
+        }
+        .font-display {
+            font-family: 'Teko', sans-serif;
+            letter-spacing: 0.05em;
+        }
+        .card {
+            background-color: rgba(23, 23, 23, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            border-radius: 1.5rem;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        .primary-button {
+            background-color: #facc15; /* Amarelo-dourado */
+            color: #171717;
+            transition: all 0.3s ease;
+        }
+        .primary-button:hover {
+            background-color: #eab308;
+            transform: scale(1.05);
+            box-shadow: 0 8px 30px rgba(250, 204, 21, 0.2);
+        }
+        .secondary-button {
+            border: 2px solid #facc15;
+            color: #facc15;
+            transition: all 0.3s ease;
+        }
+        .secondary-button:hover {
+            background-color: rgba(250, 204, 21, 0.1);
+            color: #fde047;
+            border-color: #fde047;
+        }
+        .profile-pic {
+            border: 4px solid #facc15;
+        }
+        .swiper-pagination-bullet-active {
+            background-color: #facc15 !important;
+        }
+    </style>
+</head>
+<body class="p-4 sm:p-6">
+
+    <div class="max-w-xl mx-auto">
+        <!-- Apresentação -->
+        <header class="text-center p-8">
+            <img class="w-32 h-32 rounded-full mx-auto profile-pic shadow-2xl" 
+                 src="img/Logo Deivid - v1.jpg" 
+                 alt="Foto de Deivid Castoldi"
+                 onerror="this.onerror=null;this.src='https://placehold.co/200x200/0a0a0a/FFFFFF?text=DC';">
+            <h1 class="font-display text-5xl uppercase text-white mt-6">Deivid Castoldi</h1>
+            <p class="text-lg text-yellow-400 font-semibold mt-1">Personal Trainer & Bodybuilder Coach</p>
+            <p class="text-sm text-gray-500 mt-2">CREF 046986-G/PR</p>
+        </header>
+
+        <!--Filosofia -->
+        <section class="card p-8 my-8 text-center">
+            <h2 class="font-display text-3xl uppercase text-yellow-400">Minha Filosofia</h2>
+            <p class="mt-4 text-gray-300 text-justify">
+                Acredito que a verdadeira performance nasce da união entre a intensidade do treino e a inteligência da ciência. Com a minha formação em Educação Física e Fisioterapia, crio programas que maximizam os seus resultados, priorizando a execução perfeita e a longevidade do seu corpo.
+            </p>
+        </section>
+
+        <!-- Formação e Expertise -->
+        <section class="my-8">
+            <h2 class="font-display text-4xl uppercase text-yellow-400 text-center mb-8">Formação e Expertise</h2>
+            <div class="space-y-4">
+                <div class="card p-6 flex items-center gap-4"><i data-lucide="trophy" class="text-yellow-400 w-8 h-8"></i><h3 class="font-semibold">Pós-graduação em Bodybuilder Coach</h3></div>
+                <div class="card p-6 flex items-center gap-4"><i data-lucide="dumbbell" class="text-yellow-400 w-8 h-8"></i><h3 class="font-semibold">Pós-graduação em Musculação Avançada</h3></div>
+                <div class="card p-6 flex items-center gap-4"><i data-lucide="heart-pulse" class="text-yellow-400 w-8 h-8"></i><h3 class="font-semibold">Conhecimento Aprofundado em Fisioterapia</h3></div>
+                <div class="card p-6 flex items-center gap-4"><i data-lucide="graduation-cap" class="text-yellow-400 w-8 h-8"></i><h3 class="font-semibold">Bacharelado em Educação Física</h3></div>
+            </div>
+        </section>
+
+        <!-- Transformações com Carrossel -->
+        <section class="my-8">
+            <h2 class="font-display text-4xl uppercase text-yellow-400 text-center mb-8">Resultados Reais, Não Promessas</h2>
+            <div class="swiper results-carousel card p-2">
+                <div class="swiper-wrapper" id="transformations-container">
+                    <!-- Slides antes/depois -->
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </section>
+
+        <!-- ServiçoseLinks -->
+        <section class="space-y-4">
+            <div class="card p-6">
+                <h3 class="font-semibold text-lg text-white">Consultoria Online</h3>
+                <p class="text-gray-400 text-sm mb-4">Receba um plano de treino e acompanhamento 100% online, desenhado exclusivamente para os seus objetivos e a sua rotina.</p>
+                <a href="https://wa.me/554699897569?text=Olá,%20Deivid!%20Vi%20sua%20página%20e%20tenho%20interesse%20em%20iniciar%20a%20consultoria%20online.%20Poderia%20me%20passar%20mais%20informações?" target="_blank" class="flex items-center justify-center gap-2 w-full p-3 rounded-lg font-bold primary-button">
+                    <i data-lucide="award"></i>
+                    <span>Iniciar Consultoria</span>
+                </a>
+            </div>
+
+            <div class="card p-6">
+                <h3 class="font-semibold text-lg text-white">Avaliação Presencial</h3>
+                <p class="text-gray-400 text-sm mb-4">Uma análise completa da sua biomecânica e dos seus objetivos para construir o plano perfeito.</p>
+                <a href="https://wa.me/554699897569?text=Olá,%20Deivid!%20Gostaria%20de%20agendar%20uma%20avaliação%20presencial.%20Quais%20são%20os%20horários%20disponíveis?" target="_blank" class="flex items-center justify-center gap-2 w-full p-3 rounded-lg font-bold secondary-button">
+                    <i data-lucide="clipboard-check"></i>
+                    <span>Agendar Avaliação</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Contacto Final -->
+        <section class="card p-8 my-8 text-center bg-yellow-400/10 border-yellow-400/50">
+             <h2 class="font-display text-3xl uppercase text-white">Pronto para começar a sua transformação?</h2>
+             <p class="mt-2 text-gray-300">Chega de treinos genéricos. Vamos construir um plano que funciona para o seu corpo e para os seus objetivos.</p>
+             <a href="https://wa.me/554699897569?text=Olá,%20Deivid!%20Tenho%20uma%20dúvida%20sobre%20seus%20serviços." target="_blank" class="mt-6 inline-flex items-center justify-center gap-2 p-3 px-6 rounded-lg font-bold primary-button">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" class="text-gray-900"><path d="M19.05 4.94C17.13 3.03 14.68 2 12 2C6.48 2 2 6.48 2 12c0 1.77.46 3.45 1.32 4.94L2 22l5.06-1.32C8.55 21.54 10.23 22 12 22h.01c5.52 0 10-4.48 10-10c0-2.68-1.03-5.13-2.96-7.06zm-7.04 15.01c-1.63 0-3.18-.49-4.49-1.36L6.9 18.94l-3.62.95l.96-3.54l-.29-.46C3.06 14.54 2.5 12.85 2.5 12c0-4.97 4.03-9 9-9s9 4.03 9 9c0 4.97-4.03 9-9 9h-.01z"/><path d="M16.5 13.5c-.12-.06-.71-.35-1.03-.41c-.32-.06-.55-.09-.78.18c-.23.27-.87.98-1.07 1.18c-.2.2-.4.22-.75.08c-.35-.14-1.47-.54-2.8-1.7c-1.04-.9-1.74-2.03-1.95-2.38c-.21-.35-.02-.54.16-.7c.16-.15.35-.38.51-.57c.16-.19.21-.32.32-.54c.1-.22.05-.42-.03-.56c-.08-.14-.7-.98-.96-1.32c-.26-.34-.52-.29-.71-.29h-.19c-.2 0-.5.08-.76.35c-.26.27-.99.97-.99 2.38c0 1.41 1.01 2.76 1.15 2.94c.14.18 1.99 3.03 4.83 4.25c.68.29 1.22.47 1.64.6c.71.22 1.36.19 1.87.11c.57-.08 1.76-.72 2-1.4c.24-.67.24-1.25.17-1.35c-.07-.1-.26-.15-.38-.21z"/></svg>
+                <span>Fale Comigo no WhatsApp</span>
+            </a>
+        </section>
+
+        <!-- Rodapé -->
+        <footer class="text-center p-8 mt-8 pb-16">
+            <div class="flex justify-center items-center space-x-6">
+                <a href="https://www.instagram.com/deivid.castoldi/" target="_blank" class="text-gray-500 hover:text-yellow-400 transition-colors"><i data-lucide="instagram"></i></a>
+                <a href="#" target="_blank" class="text-gray-500 hover:text-yellow-400 transition-colors"><i data-lucide="youtube"></i></a>
+                <a href="#" target="_blank" class="text-gray-500 hover:text-yellow-400 transition-colors"><i data-lucide="facebook"></i></a>
+            </div>
+            <div class="mt-10 pt-6 border-t border-gray-800">
+                <p class="text-xs text-gray-600">Desenvolvido por <a href="#" class="hover:text-yellow-400">brNobas</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+      lucide.createIcons();
+
+      // ==================================================================
+      // TRANSFORMAÇÕES
+      // ==================================================================
+      const transformationsData = [
+        {
+          transformationImage: 'img/Antes-depois-01-isabel.jpg',
+          comment: 'Com foco e a metodologia certa, a Isabel alcançou uma definição muscular incrível em apenas 5 meses. Um exemplo de dedicação!'
+        },
+        {
+          transformationImage: 'img/Antes-depois-02-rodrigo.jpg',
+          comment: 'O Rodrigo procurava mais força e bem-estar. Com um treino focado na sua individualidade, os resultados falam por si.'
+        }
+      ];
+
+      // ==================================================================
+
+      const container = document.getElementById('transformations-container');
+      
+      transformationsData.forEach(item => {
+        const slide = document.createElement('div');
+        slide.className = 'swiper-slide';
+        slide.innerHTML = `
+          <div class="p-4">
+              <div class="flex flex-col items-center gap-6">
+                  <div class="w-full relative">
+                      <img src="${item.transformationImage}" alt="Transformação de aluno" class="rounded-lg w-full aspect-video object-cover" />
+                      <div class="absolute bottom-2 left-2 font-display text-2xl text-white/80" style="text-shadow: 1px 1px 3px #000">ANTES</div>
+                      <div class="absolute bottom-2 right-2 font-display text-2xl text-yellow-400" style="text-shadow: 1px 1px 3px #000">DEPOIS</div>
+                  </div>
+                  <div class="w-full pt-4 text-center">
+                      <p class="text-gray-300 italic">"${item.comment}"</p>
+                      <p class="text-right text-yellow-500 font-semibold mt-2">- Deivid Castoldi</p>
+                  </div>
+              </div>
+          </div>
+        `;
+        container.appendChild(slide);
+      });
+
+      // Inicializa o Swiper.js
+      new Swiper('.results-carousel', {
+        loop: true,
+        autoplay: {
+          delay: 5500,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        },
+      });
+    </script>
+</body>
+</html>
